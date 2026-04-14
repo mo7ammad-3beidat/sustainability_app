@@ -4,14 +4,16 @@ import 'package:video_player/video_player.dart';
 
 void main() => runApp(VideoApp());
 
-class VideoApp extends StatefulWidget {
+class VideoApp extends StatefulWidget
+{
   VideoApp({super.key});
 
   @override
   _VideoAppState createState() => _VideoAppState();
 }
 
-class _VideoAppState extends State<VideoApp> {
+class _VideoAppState extends State<VideoApp>
+{
   late VideoPlayerController _controller;
 
   @override
@@ -144,6 +146,7 @@ class _VideoAppState extends State<VideoApp> {
                 ),
               ),
             ),
+            
             Spacer(),
           ],
         ),

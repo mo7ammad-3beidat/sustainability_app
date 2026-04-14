@@ -4,7 +4,8 @@ import 'package:flutter_app_myinfo/questions_screen.dart';
 import 'package:flutter_app_myinfo/video_Screen.dart';
 import 'package:just_audio/just_audio.dart';
 
-class ResultPage extends StatefulWidget {
+class ResultPage extends StatefulWidget
+{
   final int totalMarks;
 
   ResultPage({required this.totalMarks});

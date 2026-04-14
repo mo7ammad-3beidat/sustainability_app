@@ -8,7 +8,8 @@ void main() {
 class ParagraphApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp
+    (
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
@@ -138,6 +139,7 @@ class ParagraphApp extends StatelessWidget {
             ),
           ),
         ),
+
         floatingActionButton: FloatingActionButton(
           onPressed: () {
             Navigator.push(
@@ -146,7 +148,8 @@ class ParagraphApp extends StatelessWidget {
             );
           },
           backgroundColor: Color.fromARGB(255, 15, 31, 7),
-          child: Text(
+          child: 
+          Text(
             "NEXT",
             style: TextStyle(
               color: Color.fromARGB(255, 255, 255, 255),

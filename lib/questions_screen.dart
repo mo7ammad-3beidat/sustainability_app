@@ -1,16 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_app_myinfo/result_screen.dart';
 
-void main() {
+void main() 
+{
   runApp(QuestiPage());
 }
 
-class QuestiPage extends StatefulWidget {
+class QuestiPage extends StatefulWidget 
+{
   @override
   _QuestiPageState createState() => _QuestiPageState();
 }
 
-class _QuestiPageState extends State<QuestiPage> {
+class _QuestiPageState extends State<QuestiPage> 
+{
   int totalMarks = 0;
   String? Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10;
 
@@ -253,6 +256,7 @@ class _QuestiPageState extends State<QuestiPage> {
                         ),
                         SizedBox(height: 10),
                         Column(
+
                           children: [
                             RadioMenuButton(
                               value: "1",
@@ -265,6 +269,7 @@ class _QuestiPageState extends State<QuestiPage> {
                               child: Text("تسخين المياه بالشمس",
                                   style: TextStyle(fontSize: 14)),
                             ),
+
                             RadioMenuButton(
                               value: "2",
                               groupValue: Q5,
@@ -276,6 +281,7 @@ class _QuestiPageState extends State<QuestiPage> {
                               child: Text("توليد الكهرباء مباشرة",
                                   style: TextStyle(fontSize: 14)),
                             ),
+
                             RadioMenuButton(
                               value: "3",
                               groupValue: Q5,
@@ -287,8 +293,10 @@ class _QuestiPageState extends State<QuestiPage> {
                               child: Text("تلويث الهواء",
                                   style: TextStyle(fontSize: 14)),
                             ),
+
                           ],
                         ),
+
                         SizedBox(height: 20),
 
                         // السؤال 6
@@ -297,6 +305,7 @@ class _QuestiPageState extends State<QuestiPage> {
                           style: TextStyle(
                               fontSize: 16, fontWeight: FontWeight.bold),
                         ),
+                        
                         SizedBox(height: 10),
                         Column(
                           children: [
